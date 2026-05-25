@@ -1,0 +1,22 @@
+  .one
+            {
+                display:flex;
+                flex-direction:row;
+                height:50px;
+                align-items:center;
+                border-width:1px;
+                border-style:solid;
+                border-color:rgb(150,150,150);
+                justify-content:space-between;
+                
+            }
+            .two
+            {
+                background-color:lightpink;
+                
+            }
+            .three
+            {
+                background-color:lightpink;
+                
+            }

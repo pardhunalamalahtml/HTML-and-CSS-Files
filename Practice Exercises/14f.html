@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      14f Exercise
+    </title>
+    <style>
+      .main
+      {
+        height:3000px;
+      }
+      .photo
+      {
+        margin-top:10px;
+        height:50px;
+        width:50px;
+        border-radius:25px;
+        object-fit:cover;
+      }
+      .s-1
+      {
+        width:80px;
+        height:350px;
+        background-color:rgb(33,33,33);
+        display:flex;
+        align-items:center;
+        flex-direction:column;
+        margin-left:-8px;
+        margin-top:-8px;
+      }
+      .side
+      {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+      }
+      .photo-1
+      {
+        width:20px;
+        height:20px;
+      }
+      .grid
+      {
+        align-items:center;
+        justify-content:space-between;
+        margin-left:12px;
+        margin-top:15px;
+        display:grid;
+        grid-template-columns:1fr 1fr;
+      }
+      .s-2
+      {
+        
+        width:200px;
+        margin-top:-9px;
+        margin-left:0px;
+        background-color:rgb(55, 55, 55);
+      }
+      .white
+      {
+        width:100px;
+      }
+      .side
+      {
+        position:fixed;
+        display:flex;
+        flex-direction:row; 
+      }
+      .information
+      {
+        color:white;
+        font-weight:bold;
+        font-family:Arial;
+        font-size:13px;
+        margin-right:120px;
+      }
+      .four,.five,.six
+      {
+        font-family:Arial;
+        font-size:15px;
+        margin-top:13px;
+        margin-left:15px;
+        color:rgb(126, 126, 126);
+      }
+
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="side">
+        <div class="s-1">
+          <div class="one">
+            <img class="photo"
+            src="cat.jpg">
+          </div>
+          <div class="two">
+            <img class="photo"
+            src="cat2.jpg">
+          </div>
+          <div class="three">
+            <img class="photo"
+            src="dog.jpg">
+          </div>
+        </div>
+        <div class="s-2">
+          <div class="grid">
+            <div class="information">
+              INFO
+            </div>
+            <div class="plus">
+              <img class="photo-1"
+              src="plus.png">
+            </div>
+          </div>
+          <div class="four">
+            # new-videos
+          </div>
+          <div class="five">
+            # updates
+          </div>
+          <div class="six">
+            # faq
+          </div> 
+        </div>
+       <!-- <div class="white">
+        </div> -->
+      </div>
+    </div>
+  </body>
+</html>

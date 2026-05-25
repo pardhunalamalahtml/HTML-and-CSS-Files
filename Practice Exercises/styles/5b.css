@@ -1,0 +1,15 @@
+.one
+    {
+        font-family:Arial;
+        font-weight:bold;
+        font-size:26px;
+        margin-bottom:8px;
+    }
+    .two
+    {
+        font-family:Arial;
+        color:red;
+        font-style:italic;
+        margin-top:0px;
+        font-size:18px;
+    }

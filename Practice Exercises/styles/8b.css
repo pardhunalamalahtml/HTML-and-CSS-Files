@@ -1,0 +1,12 @@
+ .one
+            {
+                vertical-align:middle;
+                width:200px;
+                display:inline-block;
+            }
+            .two,
+            .three
+            {
+                display:inline-block;
+                vertical-align:middle;  
+            }

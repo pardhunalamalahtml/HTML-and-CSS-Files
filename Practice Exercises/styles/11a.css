@@ -1,0 +1,13 @@
+            .one
+            {
+                background-color:lightblue;
+            }
+            .two
+            {
+                background-color:lightpink;  
+            }
+            .three
+            {
+                display:grid;
+                grid-template-columns:200px 75px;
+            }

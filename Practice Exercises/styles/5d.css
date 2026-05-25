@@ -1,0 +1,28 @@
+    .p
+    {
+        text-align:center;
+        margin-top:0;
+        margin-bottom:0;
+    }
+    
+    
+    .one
+    {
+        font-family:Arial;
+        font-weight:bold;
+        font-size:20px;
+        margin-top:20px;
+        margin-bottom:20px;
+
+    }
+    .two
+    {
+        font-family:Arial;
+        font-size:12px;
+        margin-bottom:20px;
+    }
+    .three
+    {
+        font-family:Arial;
+        color:rgb(58, 108, 199);
+    }

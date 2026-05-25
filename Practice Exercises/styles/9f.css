@@ -1,0 +1,44 @@
+            p
+            {
+                font-family:Arial;
+                margin-top:0;
+                margin-bottom:0;
+            }
+            .one
+            {
+                width:150px;
+                height:150px;
+                object-fit:cover;
+                margin-bottom:12px;               
+            }
+            .two
+            {
+                font-family:Arial;
+                font-weight:bold;
+                font-size:18px;
+                margin-top:0px;
+                margin-left:8px;
+                margin-bottom:4px;
+            }
+            .three
+            {
+                margin-left:8px;
+                color:rgb(100, 100, 100);
+                margin-bottom:12px;
+            }
+            .four
+            {
+                margin-left:8px;
+                margin-bottom:10px;
+                border-radius:4px;
+                background-color:rgb(24, 119, 242);
+                border:none;
+                padding-top:10px;
+                padding-right:20px;
+                padding-left:20px;
+                padding-bottom:10px;
+                font-size:16px;
+                color:white;
+                
+            }
+            

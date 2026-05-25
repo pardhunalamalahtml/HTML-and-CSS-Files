@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>
+      14e Exercise
+    </title>
+    <style>
+      .body
+      {
+        height:2000px;
+      }
+      .header
+      {
+        z-index:1;
+        position:relative;
+      }
+      .main
+      {
+        position:fixed;
+        z-index:0;
+        display:grid;
+        grid-template-columns:1fr 2fr 1fr;
+        justify-content:center;
+        align-items:center;
+      }
+      .last
+      {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+      }
+      .photo
+      {
+        width:50px;
+        height:50px;
+        border-radius:25px;
+        object-fit:cover;
+      }
+      .name
+      {
+        font-family:Arial;
+        font-size:14px;
+        font-weight:bold;
+        margin-left:10px;
+      }
+      .one
+      {
+        margin-left:110px;
+      }
+      .add
+      {
+        background-color:rgb(9, 146, 226);
+        padding-top:9px;
+        padding-bottom:9px;
+        padding-left:5px;
+        padding-right:5px;
+        border:1px solid;
+        color:white;
+        border-radius:6px;
+        font-family:Arial;
+        font-weight:550;
+        font-size:12px;
+      }
+      .msg
+      {
+        font-size:12px;
+        font-weight:bold;
+        margin-left:10px;
+        color:black;
+        border:none;
+        padding-top:9px;
+        padding-bottom:9px;
+        border-radius:6px;
+      }
+      .msg:hover
+      {
+        cursor:pointer;
+      }
+      .add:hover
+      {
+        cursor:pointer;
+      }
+      .name:hover
+      {
+        cursor:pointer;
+      }
+      .photo:hover
+      {
+        cursor:pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="body">
+      <div class="header">
+        <div class="main">
+          <div class="one">
+            <img class="photo"
+            src="cat.jpg">
+          </div>
+          <div class="name">
+            Oliver Cat
+          </div>
+          <div class="last">
+            <button class="add">
+              Add Friend
+            </button>
+            <button class="msg">
+              Message
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+            .one
+            {
+                display:grid;
+                grid-template-columns:1fr 1fr 1fr 1fr ;
+                column-gap:20px;
+                row-gap:10px;
+            }
+            .two,.three,.four,.five,.six,.seven,.eight,.nine
+            {
+                background-color:lightpink;
+            }

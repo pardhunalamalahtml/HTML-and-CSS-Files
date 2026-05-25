@@ -1,0 +1,15 @@
+  .one
+            {
+                display:flex;
+                flex-direction:row;
+            }
+            .two
+            {
+                width:200px;
+                background-color:lightblue;
+            }
+            .three
+            {
+                width:75px;
+                background-color:lightpink;
+            }
